@@ -1,0 +1,16 @@
+{
+  "type": "record",
+  "name": "Order",
+  "namespace": "com.example.avro",
+  "fields": [
+    { "name": "orderId", "type": "string" },
+    { "name": "amount", "type": "double" },
+    { "name": "createdAt", "type": "string" },
+
+    {
+      "name": "status",
+      "type": ["null", "string"],
+      "default": null
+    }
+  ]
+}
